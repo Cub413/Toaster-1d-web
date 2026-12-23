@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -27,13 +28,10 @@ body{
     radial-gradient(circle at top,
     rgba(255,120,0,.14),
     transparent 40%),
-
     radial-gradient(circle at bottom,
     rgba(255,60,0,.08),
     transparent 40%),
-
     #000;
-
     z-index:-2;
 }
 
@@ -56,12 +54,8 @@ body{
 }
 
 @keyframes float{
-    from{
-        transform:translateY(100vh);
-    }
-    to{
-        transform:translateY(-100vh);
-    }
+    from{transform:translateY(100vh);}
+    to{transform:translateY(-100vh);}
 }
 
 /* header */
@@ -76,17 +70,12 @@ header{
     filter:
     drop-shadow(0 0 20px rgba(255,120,0,.4))
     drop-shadow(0 0 80px rgba(255,80,0,.15));
-
     animation:logoFloat 4s ease-in-out infinite;
 }
 
 @keyframes logoFloat{
-    0%,100%{
-        transform:translateY(0px);
-    }
-    50%{
-        transform:translateY(-6px);
-    }
+    0%,100%{transform:translateY(0px);}
+    50%{transform:translateY(-6px);}
 }
 
 /* hero */
@@ -102,21 +91,15 @@ header{
 .card{
     width:100%;
     max-width:1100px;
-
     background:linear-gradient(
         180deg,
         rgba(255,255,255,.05),
         rgba(255,255,255,.02)
     );
-
     border:1px solid rgba(255,255,255,.08);
-
     border-radius:30px;
-
     overflow:hidden;
-
     backdrop-filter:blur(12px);
-
     box-shadow:
     0 0 60px rgba(255,100,0,.08),
     0 20px 80px rgba(0,0,0,.9);
@@ -129,7 +112,6 @@ header{
     display:flex;
     justify-content:center;
     align-items:center;
-
     background:
     radial-gradient(circle at center,
     rgba(255,120,0,.12),
@@ -141,7 +123,6 @@ header{
     height:190px;
     position:relative;
     transform-style:preserve-3d;
-
     animation:rotate 12s linear infinite;
 }
 
@@ -149,16 +130,12 @@ header{
     position:absolute;
     width:190px;
     height:190px;
-
     border:1px solid rgba(255,255,255,.1);
-
-    background:
-    linear-gradient(
+    background:linear-gradient(
         135deg,
         rgba(255,120,0,.08),
         rgba(255,60,0,.03)
     );
-
     box-shadow:
     inset 0 0 40px rgba(255,120,0,.18),
     0 0 25px rgba(255,120,0,.08);
@@ -172,12 +149,8 @@ header{
 .bottom{transform:rotateX(-90deg) translateZ(95px);}
 
 @keyframes rotate{
-    from{
-        transform:rotateX(-18deg) rotateY(0deg);
-    }
-    to{
-        transform:rotateX(-18deg) rotateY(360deg);
-    }
+    from{transform:rotateX(-18deg) rotateY(0deg);}
+    to{transform:rotateX(-18deg) rotateY(360deg);}
 }
 
 /* contenido */
@@ -187,21 +160,13 @@ header{
 
 .tag{
     display:inline-block;
-
     padding:8px 16px;
-
     border-radius:999px;
-
     background:rgba(255,120,0,.12);
-
     border:1px solid rgba(255,120,0,.25);
-
     color:#ffb27d;
-
     font-size:13px;
-
     letter-spacing:1px;
-
     margin-bottom:24px;
 }
 
@@ -237,31 +202,23 @@ h1{
 }
 
 .primary{
-    background:
-    linear-gradient(
+    background:linear-gradient(
         135deg,
         #ff7b00,
         #ff3c00
     );
-
     color:white;
-
-    box-shadow:
-    0 0 35px rgba(255,120,0,.3);
+    box-shadow:0 0 35px rgba(255,120,0,.3);
 }
 
 .primary:hover{
     transform:translateY(-5px) scale(1.03);
-
-    box-shadow:
-    0 0 60px rgba(255,120,0,.5);
+    box-shadow:0 0 60px rgba(255,120,0,.5);
 }
 
 .secondary{
     border:1px solid rgba(255,255,255,.08);
-
     background:rgba(255,255,255,.03);
-
     color:#ddd;
 }
 
@@ -272,22 +229,15 @@ h1{
 /* specs */
 .specs{
     margin-top:55px;
-
     display:grid;
-
-    grid-template-columns:
-    repeat(auto-fit,minmax(220px,1fr));
-
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
     gap:22px;
 }
 
 .spec{
     padding:28px;
-
     border-radius:22px;
-
     background:rgba(255,255,255,.03);
-
     border:1px solid rgba(255,255,255,.05);
 }
 
@@ -318,72 +268,48 @@ h1{
 
 .shots-grid{
     display:grid;
-
-    grid-template-columns:
-    repeat(auto-fit,minmax(420px,1fr));
-
+    grid-template-columns:repeat(auto-fit,minmax(420px,1fr));
     gap:30px;
 }
 
 .shot{
     position:relative;
-
     overflow:hidden;
-
     border-radius:28px;
-
-    background:
-    linear-gradient(
+    background:linear-gradient(
         180deg,
         rgba(255,255,255,.05),
         rgba(255,255,255,.02)
     );
-
     border:1px solid rgba(255,255,255,.06);
-
     aspect-ratio:16/9;
-
     transition:.45s;
-
-    box-shadow:
-    0 0 40px rgba(255,120,0,.06);
-
+    box-shadow:0 0 40px rgba(255,120,0,.06);
     backdrop-filter:blur(10px);
 }
 
 .shot::before{
     content:"";
-
     position:absolute;
     inset:0;
-
-    background:
-    linear-gradient(
+    background:linear-gradient(
         180deg,
         transparent,
         rgba(0,0,0,.2)
     );
-
     z-index:1;
-
     pointer-events:none;
 }
 
 .shot:hover{
-    transform:
-    translateY(-10px)
-    scale(1.02);
-
-    box-shadow:
-    0 0 70px rgba(255,120,0,.16);
+    transform:translateY(-10px) scale(1.02);
+    box-shadow:0 0 70px rgba(255,120,0,.16);
 }
 
 .shot img{
     width:100%;
     height:100%;
-
     object-fit:cover;
-
     transition:1s;
 }
 
@@ -393,17 +319,12 @@ h1{
 
 /* móvil */
 @media(max-width:900px){
-
     .shots-grid{
-
         grid-template-columns:1fr;
-
     }
-
 }
 
 @media(max-width:700px){
-
     .section-title{
         font-size:32px;
     }
@@ -411,17 +332,6 @@ h1{
     .shot{
         border-radius:22px;
     }
-
-}
-/* footer */
-footer{
-    text-align:center;
-    padding:50px 20px;
-    color:#555;
-    font-size:14px;
-}
-
-@media(max-width:700px){
 
     h1{
         font-size:42px;
@@ -438,14 +348,18 @@ footer{
     .cube{
         transform:scale(.8);
     }
+}
 
-    .section-title{
-        font-size:32px;
-    }
-
+/* footer */
+footer{
+    text-align:center;
+    padding:50px 20px;
+    color:#555;
+    font-size:14px;
 }
 </style>
 </head>
+
 <body>
 
 <div class="bg"></div>
@@ -453,7 +367,7 @@ footer{
 <div class="particles" id="particles"></div>
 
 <header>
-    <img class="logo" src="archivos/text.png">
+    <img class="logo" src="archivos/text.png" alt="Toaster 1D">
 </header>
 
 <section class="hero">
@@ -489,15 +403,15 @@ footer{
 
             <div class="buttons">
 
-            <!-- BOTÓN DESCARGA -->
-
-<a
-    href="archivos/toaster1d.apk"
-    target="_blank"
-    class="btn primary"
->
-    Descargar APK
-</a>
+                <!-- DESCARGA DESDE MEDIAFIRE -->
+                <a
+                    href="https://www.mediafire.com/file/e2vitse6u5ifrt9/Toaster1D.apk/file"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn primary"
+                >
+                    Descargar APK
+                </a>
 
                 <a href="#screenshots" class="btn secondary">
                     Ver capturas
@@ -538,10 +452,7 @@ footer{
 
 <!-- CAPTURAS -->
 
-<section
-    class="screenshots"
-    id="screenshots"
->
+<section class="screenshots" id="screenshots">
 
     <h2 class="section-title">
         Capturas de la App
@@ -550,23 +461,23 @@ footer{
     <div class="shots-grid">
 
         <div class="shot">
-            <img src="archivos/1.png">
+            <img src="archivos/1.png" alt="Captura 1 de Toaster 1D">
         </div>
 
         <div class="shot">
-            <img src="archivos/2.png">
+            <img src="archivos/2.png" alt="Captura 2 de Toaster 1D">
         </div>
 
         <div class="shot">
-            <img src="archivos/3.png">
+            <img src="archivos/3.png" alt="Captura 3 de Toaster 1D">
         </div>
 
         <div class="shot">
-            <img src="archivos/4.png">
+            <img src="archivos/4.png" alt="Captura 4 de Toaster 1D">
         </div>
 
         <div class="shot">
-            <img src="archivos/5.png">
+            <img src="archivos/5.png" alt="Captura 5 de Toaster 1D">
         </div>
 
     </div>
@@ -581,28 +492,26 @@ footer{
 /* PARTÍCULAS OPTIMIZADAS */
 
 const particles =
-  document.getElementById("particles");
+    document.getElementById("particles");
 
-/* menos partículas */
 const PARTICLE_COUNT = 45;
 
-for (let i = 0; i < PARTICLE_COUNT; i++) {
-  
-  const p =
-    document.createElement("div");
-  
-  p.className = "particle";
-  
-  p.style.left =
-    Math.random() * 100 + "%";
-  
-  p.style.animationDuration =
-    (16 + Math.random() * 20) + "s";
-  
-  p.style.opacity =
-    (0.15 + Math.random() * 0.3);
-  
-  particles.appendChild(p);
+for(let i = 0; i < PARTICLE_COUNT; i++){
+
+    const p = document.createElement("div");
+
+    p.className = "particle";
+
+    p.style.left =
+        Math.random() * 100 + "%";
+
+    p.style.animationDuration =
+        (16 + Math.random() * 20) + "s";
+
+    p.style.opacity =
+        (0.15 + Math.random() * 0.3);
+
+    particles.appendChild(p);
 }
 </script>
 
